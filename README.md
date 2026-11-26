@@ -7,4 +7,5 @@ Learning python from basics and implementing it<br>
 5> Error handling<br>
 6> Python libraries<br>
 <br>
+Contains small basic projects all in one repository
 (note: references: freecodecamp, youtube videos )<br>
