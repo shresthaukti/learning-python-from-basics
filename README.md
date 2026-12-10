@@ -10,3 +10,10 @@ Learning python from basics and implementing it<br>
 ### Contains small basic projects all in one repository <br>
 (note: references: freecodecamp, youtube videos )<br>
 ## File structure 
+```
+py/
+├── time_of_day/
+│   ├── time.py
+│   └── file-b.txt
+└── folder2/
+    └── file-c.txt
