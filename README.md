@@ -15,5 +15,5 @@ py/
 ├── time_of_day/
 │   ├── time.py
 │   └── file-b.txt
-└── folder2/
-    └── file-c.txt
+└── KBC/
+    └── mini_kbc.py
