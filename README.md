@@ -14,6 +14,5 @@ Learning python from basics and implementing it<br>
 py/
 ├── time_of_day/
 │   ├── time.py
-│   └── file-b.txt
 └── KBC/
     └── mini_kbc.py
