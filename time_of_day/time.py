@@ -1,5 +1,5 @@
 import time
-t = time.strftime('%H:%M:%S')
+t = int(time.strftime('%H'))
 m="morning"
 n="noon"
 a="afternoon"
@@ -8,15 +8,15 @@ ni="night"
 mi="midnight"
 
 print(t)
-if t == time.strftime("00:00:00"):
+if t == 0:
     print(mi)
-elif t < time.strftime("12:00:00"):
+elif t < 12:
     print(m)
-elif t == time.strftime("12:00:00"):
+elif t ==12:
     print(n)
-elif t <=time.strftime("16:00:00"):
+elif t <=16:
     print(a)
-elif t <=time.strftime("19:00:00"):
+elif t <=19:
     print(e)
 else:
     print(ni)
